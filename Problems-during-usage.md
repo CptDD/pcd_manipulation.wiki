@@ -6,4 +6,5 @@ A simple solution is to modify the CMakeLists.txt file of the package by adding 
 
 This can be carried out by
 **add_dependencies(your_node_name ${PROJECT_NAME}_generate_messages_cpp)**
+
 You can find more on that [here](https://answers.ros.org/question/185660/how-to-include-header-file-generated-by-catkin-srv/).
