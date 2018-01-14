@@ -38,3 +38,6 @@ The Gazebo model of a cafe table
 ## baxter_gazebo
 Package containing files needed for the simulation of Baxter.
 
+## pics
+Miscellaneous folder containing snapshots taken during the demo execution.
+
