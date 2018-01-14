@@ -30,3 +30,8 @@ The Gazebo model of a beer bottle
 The package comes with the Baxter repositories, containing all the functionalities needed to use Baxter in the Gazebo simulator. 
 This package has additional world files, contained in the worlds folder.
 
+## baxter_moveit_config
+The packages contains the Baxter MoveIt! configuration package modified to allow trajectory planning with the Asus attached.
+## cafe_table
+The Gazebo model of a cafe table
+
