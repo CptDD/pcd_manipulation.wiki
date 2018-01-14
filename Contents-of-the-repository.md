@@ -35,3 +35,6 @@ The packages contains the Baxter MoveIt! configuration package modified to allow
 ## cafe_table
 The Gazebo model of a cafe table
 
+## baxter_gazebo
+Package containing files needed for the simulation of Baxter.
+
