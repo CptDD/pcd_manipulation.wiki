@@ -3,8 +3,9 @@
 The demo assumes that you have all the required components necessary for ROS, Baxter, Gazebo, MoveIt!, etc.
 
 ## 1) If you have the required components and a catkin workspace
-* Copy all the packages packages(folders) from the repository except beet bottle into your workspace
+* Copy all the packages packages(folders) from the repository except beet bottle, pics and cafe_table into your workspace
 * Copy the beer_bottle folder into the hidden folder .gazebo/models
+* Copy the cafe_table folder into the hidden folder .gazebo/models
 * catkin_make your workspace
 
 ## 2) If you do not have the components 
