@@ -6,6 +6,9 @@ that build up the model of Baxter, needed for visualisation and simulation.
 
 The package from this repository has additional files that add an Asus Xtion simulated sensor on one of the arms of the robot.
 
+## bulb_scanner
+This ROS package 
+
 ## baxter_gripper_srv
 It contains functionalities allowing the opening/closing of the grippers of the robot. It is implemented as a 
 ROS service.
